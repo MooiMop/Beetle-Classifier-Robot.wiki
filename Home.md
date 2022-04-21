@@ -1,0 +1,6 @@
+Welcome to the Beetle-Classifier-Robot wiki! 
+The text on this wiki is adapted from the appendix of my master's thesis.
+
+Commanding all moving parts in the setup, performing measurements with the camera and analyzing the data was all done using various Python scripts. An object-oriented approach was used, where seperate parts of the measurement setup were coded as instances of various Python classes. This mainly provides benefits to the user experience as connections to physical devices can be initialized easily, and connections to multiple similar devices can be maintained by creating multiple instances of the same class. The measurement setup as a whole is controlled through a simple Jupyter Notebook pseudo-interface.
+
+The Python project as a whole is lovingly dubbed _Beetle Classifier Robot_ or BCR for short. The master file BCR.py, containing the `BCR`class, is the main script an experimenter interfaces with. Upon initialization, it connects to all necessary devices. Once connected, the user is free to control all devices individually. The main attraction however, are the different class functions representing automatic measurement sequences. 
